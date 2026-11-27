@@ -1,0 +1,15 @@
+MtaaConnect backend setup:
+1) Install Node.js 18+
+2) Run npm install
+3) Copy .env.example to .env; set a strong ADMIN_KEY.
+4) Configure Gmail SMTP with a Google App Password (not normal password).
+5) Run npm start and open http://localhost:3000
+
+Admin API: send x-admin-key header:
+GET /api/admin/workers
+POST /api/admin/workers/ID/approve
+GET /api/admin/orders
+POST /api/admin/orders/ORDER_ID/verify
+GET /api/admin/messages
+
+Payment: this MVP only collects a reference and supports manual verification. It does NOT automatically process or confirm M-Pesa. Check the transaction in your M-Pesa account before verifying. For automatic STK push, integrate Safaricom Daraja and validate callbacks. Add HTTPS, rate limiting, secure admin UI, backups and privacy policy before public launch.

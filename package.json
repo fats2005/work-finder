@@ -1,0 +1,1 @@
+{"name":"mtaaconnect","version":"1.0.0","scripts":{"start":"node server.js"},"dependencies":{"better-sqlite3":"^11.8.1","dotenv":"^16.4.7","express":"^4.21.2","helmet":"^8.0.0","nodemailer":"^6.10.0"}}
